@@ -1,7 +1,7 @@
 {
   "name": "simple-file-server",
   "version": "1.0.0",
-  "description": "A simple HTTP file server that serves static files from a public folder on your local network",
+  "description": "A simple HTTP file server that serves static files from a public folder on your local network.",
   "main": "index.js",
   "bin": "index.js",
   "scripts": {
