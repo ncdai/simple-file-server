@@ -1,0 +1,31 @@
+{
+  "name": "simple-file-server",
+  "version": "1.0.0",
+  "description": "A simple HTTP file server that serves static files from a public folder on your local network",
+  "main": "index.js",
+  "bin": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "build": "pkg . --out-path dist",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "pkg": {
+    "scripts": "index.js",
+    "targets": [
+      "node18-win-x64"
+    ],
+    "outputPath": "dist"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.18.2",
+  "devDependencies": {
+    "pkg": "^5.8.1"
+  },
+  "dependencies": {
+    "commander": "^14.0.2",
+    "express": "^5.1.0",
+    "serve-handler": "^6.1.6"
+  }
+}
