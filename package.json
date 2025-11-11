@@ -24,8 +24,6 @@
     "pkg": "^5.8.1"
   },
   "dependencies": {
-    "commander": "^14.0.2",
-    "express": "^5.1.0",
     "serve-handler": "^6.1.6"
   }
 }
